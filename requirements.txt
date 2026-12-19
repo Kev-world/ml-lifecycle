@@ -1,0 +1,47 @@
+# Default
+hyperopt>=0.3.0
+ipywidgets>=8.1.9
+matplotlib>=3.11.2
+mlflow>=3.18.2
+nltk>=3.10.4
+numpy>=2.5.5
+numpyencoder>=0.3.2
+pandas>=3.1.2
+python-dotenv>=1.2.4
+ray[air]>=2.61.0
+scikit-learn>=1.10.0
+snorkel>=0.10.0
+SQLAlchemy>=2.1.10
+torch>=2.16.0
+transformers>=5.27.1
+
+# Notebook
+cleanlab>=2.9.0
+jupyterlab>=4.7.0
+lime>=0.2.0.1
+seaborn>=0.13.2
+wordcloud>=1.9.6
+
+# Documentation
+mkdocs>=1.6.1
+mkdocstrings[python]>=1.0.8
+
+# Styling
+black>=26.12.0
+flake8>=7.5.0
+Flake8-pyproject>=1.2.4
+isort>=9.0.2
+pyupgrade>=3.22.0
+
+# Testing
+great-expectations>=1.25.0
+pytest>=9.2.0
+pytest-cov>=7.1.0
+
+# Development
+fastapi>=0.168.3
+pre-commit>=4.7.0
+typer>=0.29.5
+
+# Deployment
+anyscale>=0.26.125
