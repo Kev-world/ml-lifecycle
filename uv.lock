@@ -2312,6 +2312,7 @@ dependencies = [
     { name = "flake8-pyproject" },
     { name = "great-expectations" },
     { name = "hyperopt" },
+    { name = "ipykernel" },
     { name = "ipywidgets" },
     { name = "isort" },
     { name = "jupyterlab" },
@@ -2341,6 +2342,11 @@ dependencies = [
     { name = "wordcloud" },
 ]
 
+[package.dev-dependencies]
+dev = [
+    { name = "ipykernel" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "anyscale", specifier = ">=0.26.125" },
@@ -2351,6 +2357,7 @@ requires-dist = [
     { name = "flake8-pyproject", specifier = ">=1.2.4" },
     { name = "great-expectations", specifier = ">=1.25.0" },
     { name = "hyperopt", specifier = ">=0.3.0" },
+    { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "ipywidgets", specifier = ">=8.1.9" },
     { name = "isort", specifier = ">=9.0.2" },
     { name = "jupyterlab", specifier = ">=4.7.0" },
@@ -2379,6 +2386,9 @@ requires-dist = [
     { name = "typer", specifier = ">=0.29.5" },
     { name = "wordcloud", specifier = ">=1.9.6" },
 ]
+
+[package.metadata.requires-dev]
+dev = [{ name = "ipykernel", specifier = ">=7.4.0" }]
 
 [[package]]
 name = "mlflow"

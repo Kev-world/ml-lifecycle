@@ -17,6 +17,7 @@ transformers>=5.27.1
 
 # Notebook
 cleanlab>=2.9.0
+ipykernel>=7.4.0
 jupyterlab>=4.7.0
 lime>=0.2.0.1
 seaborn>=0.13.2

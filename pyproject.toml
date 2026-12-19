@@ -13,6 +13,7 @@ dependencies = [
     "flake8-pyproject>=1.2.4",
     "great-expectations>=1.25.0",
     "hyperopt>=0.3.0",
+    "ipykernel>=7.4.0",
     "ipywidgets>=8.1.9",
     "isort>=9.0.2",
     "jupyterlab>=4.7.0",
@@ -40,4 +41,9 @@ dependencies = [
     "transformers>=5.27.1",
     "typer>=0.29.5",
     "wordcloud>=1.9.6",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
 ]
